@@ -13,4 +13,4 @@
 - Falcon-7B from [AI-ModelScope/falcon-7b](https://modelscope.cn/models/AI-ModelScope/falcon-7b)
 - Pythia-12B from [EleutherAI/pythia-12b](https://modelscope.cn/models/EleutherAI/pythia-12b)
 
-The model weights are excluded from GitHub. The The shell script uses the path variables defined at its top.
+The model weights are excluded from GitHub. The shell script uses the path variables defined at its top.
