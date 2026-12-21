@@ -1,62 +1,62 @@
-Worker psxjn35xrw45n801-worker-0
+Worker worker-final
 2.4.1+cu121 4.33.0
 NVIDIA A100-SXM4-80GB
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
 Stage: smoke / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading <MODEL_ROOT>/Llama-2-7b-hf
 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.46s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  4.96s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.34s/it]
 Smoke test Llama-2-7b-hf: {'dense': 10.032532629591083, 'streaming': 11.280892944967668, 'recompute': 10.699790457272853}
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/MPT-7B
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+Loading <MODEL_ROOT>/MPT-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]<ENV_ROOT>/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
   return torch.load(checkpoint_file, map_location=map_location)
 Loading checkpoint shards:  50%|█████     | 1/2 [00:28<00:28, 28.38s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 16.61s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 18.38s/it]
 Smoke test MPT-7B: {'dense': 5.226236747008361, 'streaming': 5.927640988604846, 'recompute': 6.275515938599345}
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Falcon-7B
+Loading <MODEL_ROOT>/Falcon-7B
 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:24<00:24, 24.65s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:35<00:00, 16.39s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:35<00:00, 17.63s/it]
 Smoke test Falcon-7B: {'dense': 8.769322025156736, 'streaming': 9.173047090892988, 'recompute': 10.049165687361562}
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Pythia-12B
+Loading <MODEL_ROOT>/Pythia-12B
 Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:07<00:14,  7.50s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:15<00:07,  7.93s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:18<00:00,  5.76s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:18<00:00,  6.30s/it]
 Smoke test Pythia-12B: {'dense': 5.787486665553648, 'streaming': 6.364321012881971, 'recompute': 6.359152630464906}
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-13b-hf
+Loading <MODEL_ROOT>/Llama-2-13b-hf
 Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:29<00:58, 29.25s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:57<00:28, 28.46s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:14<00:00, 23.18s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:14<00:00, 24.69s/it]
 Smoke test Llama-2-13b-hf: {'dense': 7.62191107742616, 'streaming': 8.434382387875559, 'recompute': 8.575634668085637}
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
 Stage: efficiency / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
 Stage: figures / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading <MODEL_ROOT>/Llama-2-7b-hf
 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:09<00:09,  9.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  5.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.11s/it]
 Evaluating Llama-2-7b-hf-dense-0-0-20000
 Evaluating Llama-2-7b-hf-window-2048-0-20000
 Evaluating Llama-2-7b-hf-streaming-2048-4-20000
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/MPT-7B
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+Loading <MODEL_ROOT>/MPT-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]<ENV_ROOT>/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
   return torch.load(checkpoint_file, map_location=map_location)
 Loading checkpoint shards:  50%|█████     | 1/2 [00:27<00:27, 27.86s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 16.41s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 18.13s/it]
 Evaluating MPT-7B-dense-0-0-20000
 Evaluating MPT-7B-window-1024-0-20000
 Evaluating MPT-7B-streaming-1024-4-20000
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Falcon-7B
+Loading <MODEL_ROOT>/Falcon-7B
 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:25<00:25, 25.27s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 16.94s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 18.19s/it]
 Evaluating Falcon-7B-dense-0-0-20000
 Evaluating Falcon-7B-window-1024-0-20000
 Evaluating Falcon-7B-streaming-1024-4-20000
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Pythia-12B
+Loading <MODEL_ROOT>/Pythia-12B
 Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:06<00:12,  6.10s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:14<00:07,  7.44s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:17<00:00,  5.34s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:17<00:00,  5.77s/it]
 Evaluating Pythia-12B-dense-0-0-20000
   19712 / 20000 tokens
 Evaluating Pythia-12B-window-1024-0-20000
 Evaluating Pythia-12B-streaming-1024-4-20000
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-13b-hf
+Loading <MODEL_ROOT>/Llama-2-13b-hf
 Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:26<00:53, 26.98s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:54<00:27, 27.15s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:10<00:00, 22.14s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:10<00:00, 23.47s/it]
 Evaluating Llama-2-13b-hf-dense-0-0-first-book
   17792 / 65133 tokens
@@ -77,12 +77,12 @@ Evaluating Llama-2-13b-hf-streaming-1024-4-first-book
   60544 / 65133 tokens
 Evaluating Llama-2-13b-hf-streaming-1024-4-first-book-newline
   61056 / 65133 tokens
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
 Stage: ablations / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading <MODEL_ROOT>/Llama-2-7b-hf
 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.50s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  4.99s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.36s/it]
 Evaluating Llama-2-7b-hf-window-4096-0-400000
   69120 / 400000 tokens
@@ -141,8 +141,8 @@ Evaluating Llama-2-7b-hf-streaming-2048-4-400000
   220288 / 400000 tokens
   294144 / 400000 tokens
   368384 / 400000 tokens
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/MPT-7B
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+Loading <MODEL_ROOT>/MPT-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]<ENV_ROOT>/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
   return torch.load(checkpoint_file, map_location=map_location)
 Loading checkpoint shards:  50%|█████     | 1/2 [00:28<00:28, 28.32s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 16.54s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 18.31s/it]
 Evaluating MPT-7B-window-2048-0-400000
@@ -173,7 +173,7 @@ Evaluating MPT-7B-streaming-512-4-400000
 Evaluating MPT-7B-streaming-1024-4-400000
   159360 / 400000 tokens
   318464 / 400000 tokens
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Falcon-7B
+Loading <MODEL_ROOT>/Falcon-7B
 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:25<00:25, 25.90s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 17.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.52s/it]
 Evaluating Falcon-7B-window-2048-0-400000
   85632 / 400000 tokens
@@ -227,7 +227,7 @@ Evaluating Falcon-7B-streaming-1024-4-400000
   201984 / 400000 tokens
   268928 / 400000 tokens
   336000 / 400000 tokens
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Pythia-12B
+Loading <MODEL_ROOT>/Pythia-12B
 Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:09<00:18,  9.30s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:19<00:09,  9.65s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  6.47s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  7.29s/it]
 Evaluating Pythia-12B-window-2048-0-400000
   83200 / 400000 tokens
@@ -279,12 +279,12 @@ Evaluating Pythia-12B-streaming-1024-4-400000
   230784 / 400000 tokens
   307840 / 400000 tokens
   384768 / 400000 tokens
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
-/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+<ENV_ROOT>/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
   torch.utils._pytree._register_pytree_node(
 Stage: oracle / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading <MODEL_ROOT>/Llama-2-7b-hf
 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.92s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.57s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.77s/it]
 Evaluating Llama-2-7b-hf-recompute-2048-0-20000
   2472 / 20000 recomputed predictions
@@ -329,8 +329,8 @@ Evaluating Llama-2-7b-hf-recompute-2048-0-20000
   19008 / 20000 recomputed predictions
   19432 / 20000 recomputed predictions
   19856 / 20000 recomputed predictions
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/MPT-7B
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+Loading <MODEL_ROOT>/MPT-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]<ENV_ROOT>/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
   return torch.load(checkpoint_file, map_location=map_location)
 Loading checkpoint shards:  50%|█████     | 1/2 [00:31<00:31, 31.10s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:44<00:00, 20.45s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:44<00:00, 22.04s/it]
 Evaluating MPT-7B-recompute-1024-0-20000
@@ -354,7 +354,7 @@ Evaluating MPT-7B-recompute-1024-0-20000
   17728 / 20000 recomputed predictions
   18656 / 20000 recomputed predictions
   19584 / 20000 recomputed predictions
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Falcon-7B
+Loading <MODEL_ROOT>/Falcon-7B
 Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:27<00:27, 27.90s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 18.92s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.27s/it]
 Evaluating Falcon-7B-recompute-1024-0-20000
   1680 / 20000 recomputed predictions
@@ -385,7 +385,7 @@ Evaluating Falcon-7B-recompute-1024-0-20000
   18080 / 20000 recomputed predictions
   18736 / 20000 recomputed predictions
   19392 / 20000 recomputed predictions
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Pythia-12B
+Loading <MODEL_ROOT>/Pythia-12B
 Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:14<00:29, 14.99s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:27<00:13, 13.50s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:31<00:00,  9.20s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:31<00:00, 10.51s/it]
 Evaluating Pythia-12B-recompute-1024-0-20000
   1600 / 20000 recomputed predictions
@@ -420,7 +420,7 @@ Evaluating Pythia-12B-recompute-1024-0-20000
   18304 / 20000 recomputed predictions
   18880 / 20000 recomputed predictions
   19456 / 20000 recomputed predictions
-Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-13b-hf
+Loading <MODEL_ROOT>/Llama-2-13b-hf
 Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:32<01:04, 32.37s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [01:05<00:33, 33.07s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:24<00:00, 26.57s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:24<00:00, 28.26s/it]
 Evaluating Llama-2-13b-hf-recompute-1024-0-first-book
   1496 / 65133 recomputed predictions
