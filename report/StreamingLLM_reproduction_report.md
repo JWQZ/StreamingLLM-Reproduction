@@ -2,7 +2,7 @@
 
 > Course project reproduction report for Generative AI and Large Language Models
 >
-> Name: Chen Jinwen  
+> Name: 陈进文  
 > Student ID: BY2642203  
 > Repository: <https://github.com/JWQZ/StreamingLLM-Reproduction>
 
@@ -36,10 +36,10 @@ PG-19 is a public benchmark for long-range language modeling. Its original data 
 | Model | Parameters | Model source |
 |---|---:|---|
 | Llama-2-7B | 7B | [3], [8] |
-| Llama-2-13B | 13B | [3], [9] |
-| MPT-7B | 7B | [4], [10] |
-| Falcon-7B | 7B | [5], [11] |
-| Pythia-12B | 12B | [6], [12] |
+| Llama-2-13B | 13B | [3], [8] |
+| MPT-7B | 7B | [4], [8] |
+| Falcon-7B | 7B | [5], [8] |
+| Pythia-12B | 12B | [6], [8] |
 
 ### 2.3 Metrics and Parameters
 
@@ -154,12 +154,4 @@ This report does not cover the paper's 4M-token full-scale curve, StreamEval, st
 
 [7] MIT-HAN-LAB. StreamingLLM: Efficient Streaming Language Models with Attention Sinks[EB/OL]. GitHub repository, 2023. https://github.com/mit-han-lab/streaming-llm.
 
-[8] SHAKECHEN. Llama-2-7b-hf[DB/OL]. ModelScope model repository, 2023. https://modelscope.cn/models/shakechen/Llama-2-7b-hf.
-
-[9] YDYAJYA. Llama-2-13b-hf[DB/OL]. ModelScope model repository, 2023. https://modelscope.cn/models/ydyajyA/Llama-2-13b-hf.
-
-[10] MOSAICML. mpt-7b[DB/OL]. ModelScope model repository, 2023. https://modelscope.cn/models/mosaicml/mpt-7b.
-
-[11] AI-MODELSCOPE. falcon-7b[DB/OL]. ModelScope model repository, 2023. https://modelscope.cn/models/AI-ModelScope/falcon-7b.
-
-[12] ELEUTHERAI. pythia-12b[DB/OL]. ModelScope model repository, 2023. https://modelscope.cn/models/EleutherAI/pythia-12b.
+[8] MODELSCOPE MODEL REPOSITORIES. Llama-2-7b-hf, Llama-2-13b-hf, mpt-7b, falcon-7b, and pythia-12b model cards[DB/OL]. 2023. https://modelscope.cn/models/shakechen/Llama-2-7b-hf; https://modelscope.cn/models/ydyajyA/Llama-2-13b-hf; https://modelscope.cn/models/mosaicml/mpt-7b; https://modelscope.cn/models/AI-ModelScope/falcon-7b; https://modelscope.cn/models/EleutherAI/pythia-12b.
