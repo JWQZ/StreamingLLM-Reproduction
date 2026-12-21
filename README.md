@@ -5,6 +5,7 @@ This repository contains the code, scripts, logs, and result files used to repro
 > Guangxuan Xiao, Yuandong Tian, Beidi Chen, Song Han, and Mike Lewis. *Efficient Streaming Language Models with Attention Sinks*. ICLR 2024.
 
 Paper: <https://arxiv.org/abs/2309.17453>  
+Repository: <https://github.com/JWQZ/StreamingLLM-Reproduction>  
 Official implementation: <https://github.com/mit-han-lab/streaming-llm>
 
 ## What the method does
