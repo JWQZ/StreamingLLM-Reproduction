@@ -1,0 +1,86 @@
+Worker psx25294xru4vuomj-worker-0
+2.4.1+cu121 4.33.0
+NVIDIA A100-SXM4-80GB
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Stage: smoke / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:26<00:26, 26.17s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:34<00:00, 15.62s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:34<00:00, 17.20s/it]
+Smoke test Llama-2-7b-hf: {'dense': 10.055606018802825, 'streaming': 11.11478474625135, 'recompute': 10.7096973562953}
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/MPT-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location=map_location)
+Loading checkpoint shards:  50%|█████     | 1/2 [00:47<00:47, 47.36s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:57<00:00, 25.48s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:57<00:00, 28.76s/it]
+Smoke test MPT-7B: {'dense': 5.195934117393036, 'streaming': 5.889488316559617, 'recompute': 6.25456250445548}
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Falcon-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:32<00:32, 32.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:48<00:00, 22.72s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:48<00:00, 24.15s/it]
+Smoke test Falcon-7B: {'dense': 8.792948985464825, 'streaming': 9.217536270737513, 'recompute': 10.102162461020706}
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Pythia-12B
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:24<00:48, 24.33s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:42<00:20, 20.56s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:52<00:00, 15.79s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:52<00:00, 17.45s/it]
+Smoke test Pythia-12B: {'dense': 5.506740885436528, 'streaming': 5.950563243318791, 'recompute': 6.197257923262669}
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-13b-hf
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:43<01:27, 43.70s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [01:27<00:44, 44.02s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:48<00:00, 33.24s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:48<00:00, 36.12s/it]
+Smoke test Llama-2-13b-hf: {'dense': 7.564154821172324, 'streaming': 8.411598714951491, 'recompute': 8.549010499753663}
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Stage: efficiency / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:22<00:22, 22.90s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:29<00:00, 13.60s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:29<00:00, 14.99s/it]
+Benchmark Llama-2-7b-hf / 256
+StartRecentKVCache: 4, 252
+Benchmark Llama-2-7b-hf / 512
+StartRecentKVCache: 4, 508
+Benchmark Llama-2-7b-hf / 1024
+StartRecentKVCache: 4, 1020
+Benchmark Llama-2-7b-hf / 2048
+StartRecentKVCache: 4, 2044
+Benchmark Llama-2-7b-hf / 4096
+StartRecentKVCache: 4, 4092
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-13b-hf
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location=map_location)
+Loading checkpoint shards:  33%|███▎      | 1/3 [00:07<00:15,  7.57s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:13<00:06,  6.37s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:16<00:00,  5.12s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:16<00:00,  5.58s/it]
+Benchmark Llama-2-13b-hf / 256
+StartRecentKVCache: 4, 252
+Benchmark Llama-2-13b-hf / 512
+StartRecentKVCache: 4, 508
+Benchmark Llama-2-13b-hf / 1024
+StartRecentKVCache: 4, 1020
+Benchmark Llama-2-13b-hf / 2048
+StartRecentKVCache: 4, 2044
+Benchmark Llama-2-13b-hf / 4096
+StartRecentKVCache: 4, 4092
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Stage: figures / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.90s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.12s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.24s/it]
+Evaluating Llama-2-7b-hf-dense-0-0-20000
+Traceback (most recent call last):
+  File "evaluate.py", line 368, in <module>
+    main()
+  File "evaluate.py", line 358, in main
+    run_cases([case for case in paper_cases() if any(ref in case.references for ref in ('figure_1', 'figure_3', 'table_1'))], args)
+  File "evaluate.py", line 254, in run_cases
+    execute_case(model, tokens, case, args)
+  File "evaluate.py", line 229, in execute_case
+    atomic_json(path, info)
+  File "evaluate.py", line 156, in atomic_json
+    temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False) + '\n', encoding='utf-8')
+  File "/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/json/__init__.py", line 234, in dumps
+    return cls(
+  File "/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/json/encoder.py", line 397, in _iterencode_dict
+    yield _floatstr(value)
+  File "/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/json/encoder.py", line 239, in floatstr
+    raise ValueError(
+ValueError: Out of range float values are not JSON compliant: nan

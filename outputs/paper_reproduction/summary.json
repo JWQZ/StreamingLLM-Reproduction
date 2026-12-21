@@ -1,0 +1,1245 @@
+[
+  {
+    "model": "Falcon-7B",
+    "method": "dense",
+    "window": 0,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 359.61932432483434,
+    "mean_nll": 5.885046039543027,
+    "tokens": 20000,
+    "seconds": 11.221573509275913
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "recompute",
+    "window": 1024,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 7.758695863774117,
+    "mean_nll": 2.048814261279671,
+    "tokens": 20000,
+    "seconds_this_attempt": 1752.413136171177
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "streaming",
+    "window": 1024,
+    "sinks": 4,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 7.745431314628558,
+    "mean_nll": 2.0471031617473563,
+    "tokens": 20000,
+    "seconds": 9.103832030668855
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "streaming",
+    "window": 1024,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 12.342041077634683,
+    "mean_nll": 2.5130114081735733,
+    "tokens": 400000,
+    "seconds": 178.8150331452489
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 1,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 12.121710994525936,
+    "mean_nll": 2.4949981418429634,
+    "tokens": 400000,
+    "seconds": 209.74599347636104
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 2,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 12.121120205124486,
+    "mean_nll": 2.49494940253552,
+    "tokens": 400000,
+    "seconds": 211.4064213782549
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2",
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 12.12037143880399,
+    "mean_nll": 2.4948876269375715,
+    "tokens": 400000,
+    "seconds": 211.06743380986154
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 8,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 12.119332331582127,
+    "mean_nll": 2.4948018909704706,
+    "tokens": 400000,
+    "seconds": 205.07842788286507
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "streaming",
+    "window": 256,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 13.601369712747681,
+    "mean_nll": 2.610170501843298,
+    "tokens": 400000,
+    "seconds": 145.94397820346057
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "streaming",
+    "window": 512,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 12.84317036418339,
+    "mean_nll": 2.5528121808821878,
+    "tokens": 400000,
+    "seconds": 151.59464169293642
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "window",
+    "window": 1024,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 11.430086815859115,
+    "mean_nll": 2.436249073216117,
+    "tokens": 20000,
+    "seconds": 6.513170994818211
+  },
+  {
+    "model": "Falcon-7B",
+    "method": "window",
+    "window": 2048,
+    "sinks": 0,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 17.909586431686854,
+    "mean_nll": 2.8853361243312374,
+    "tokens": 400000,
+    "seconds": 139.77626191824675
+  },
+  {
+    "model": "Llama-2-13b-hf",
+    "method": "dense",
+    "window": 0,
+    "sinks": 0,
+    "limit": 0,
+    "first_book": true,
+    "newline": false,
+    "references": [
+      "figure_1"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 5489.576944549063,
+    "mean_nll": 8.610606472253677,
+    "tokens": 65133,
+    "seconds": 416.4059958849102
+  },
+  {
+    "model": "Llama-2-13b-hf",
+    "method": "recompute",
+    "window": 1024,
+    "sinks": 0,
+    "limit": 0,
+    "first_book": true,
+    "newline": false,
+    "references": [
+      "figure_1"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 5.420861742736298,
+    "mean_nll": 1.6902547959382657,
+    "tokens": 65133,
+    "seconds_this_attempt": 8323.189066492021
+  },
+  {
+    "model": "Llama-2-13b-hf",
+    "method": "streaming",
+    "window": 1024,
+    "sinks": 4,
+    "limit": 0,
+    "first_book": true,
+    "newline": true,
+    "references": [
+      "table_1"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 5.504116070400594,
+    "mean_nll": 1.7054961887808868,
+    "tokens": 65133,
+    "seconds": 32.03706999309361
+  },
+  {
+    "model": "Llama-2-13b-hf",
+    "method": "streaming",
+    "window": 1024,
+    "sinks": 4,
+    "limit": 0,
+    "first_book": true,
+    "newline": false,
+    "references": [
+      "figure_1",
+      "table_1"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 5.4027652673865925,
+    "mean_nll": 1.6869109090517271,
+    "tokens": 65133,
+    "seconds": 32.327008156105876
+  },
+  {
+    "model": "Llama-2-13b-hf",
+    "method": "window",
+    "window": 1024,
+    "sinks": 0,
+    "limit": 0,
+    "first_book": true,
+    "newline": false,
+    "references": [
+      "figure_1",
+      "table_1"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 5466.605152191962,
+    "mean_nll": 8.606413072433057,
+    "tokens": 65133,
+    "seconds": 24.90733345784247
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "dense",
+    "window": 0,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 1873.8160729352696,
+    "mean_nll": 7.535732311202185,
+    "tokens": 20000,
+    "seconds": 22.970701456069946
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "recompute",
+    "window": 2048,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 5.578062917753502,
+    "mean_nll": 1.7188415687676242,
+    "tokens": 20000,
+    "seconds_this_attempt": 2560.6918069105595
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "streaming",
+    "window": 1024,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 9.324909089033106,
+    "mean_nll": 2.2326892163170053,
+    "tokens": 400000,
+    "seconds": 155.18468923307955
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 4,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 5.591512535777971,
+    "mean_nll": 1.72124982941831,
+    "tokens": 20000,
+    "seconds": 8.493850782513618
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 9.090410602454162,
+    "mean_nll": 2.2072200779562547,
+    "tokens": 400000,
+    "seconds": 162.81665954366326
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "streaming",
+    "window": 4096,
+    "sinks": 1,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 12.729118370323572,
+    "mean_nll": 2.5438921541084403,
+    "tokens": 400000,
+    "seconds": 244.0403416249901
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "streaming",
+    "window": 4096,
+    "sinks": 2,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 12.681029707697109,
+    "mean_nll": 2.5401071529435844,
+    "tokens": 400000,
+    "seconds": 235.86647543497384
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "streaming",
+    "window": 4096,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2",
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 9.611845937082382,
+    "mean_nll": 2.2629962895604163,
+    "tokens": 400000,
+    "seconds": 235.89246128872037
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "streaming",
+    "window": 4096,
+    "sinks": 8,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 9.55925331209487,
+    "mean_nll": 2.2575096185835153,
+    "tokens": 400000,
+    "seconds": 237.93866472505033
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "streaming",
+    "window": 512,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 9.736127190210725,
+    "mean_nll": 2.2758434195081443,
+    "tokens": 400000,
+    "seconds": 151.97774065844715
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "window",
+    "window": 2048,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 2798.9623687648586,
+    "mean_nll": 7.9370040448966215,
+    "tokens": 20000,
+    "seconds": 7.159585738554597
+  },
+  {
+    "model": "Llama-2-7b-hf",
+    "method": "window",
+    "window": 4096,
+    "sinks": 0,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 3361.632373780919,
+    "mean_nll": 8.120181960512271,
+    "tokens": 400000,
+    "seconds": 172.5443298947066
+  },
+  {
+    "model": "MPT-7B",
+    "method": "dense",
+    "window": 0,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 393.88739303987603,
+    "mean_nll": 5.976065063980734,
+    "tokens": 20000,
+    "seconds": 14.94326838478446
+  },
+  {
+    "model": "MPT-7B",
+    "method": "recompute",
+    "window": 1024,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 7.825860992229359,
+    "mean_nll": 2.057433761329084,
+    "tokens": 20000,
+    "seconds_this_attempt": 1234.0255043711513
+  },
+  {
+    "model": "MPT-7B",
+    "method": "streaming",
+    "window": 1024,
+    "sinks": 4,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 8.57425933868956,
+    "mean_nll": 2.1487646148246675,
+    "tokens": 20000,
+    "seconds": 3.8413182124495506
+  },
+  {
+    "model": "MPT-7B",
+    "method": "streaming",
+    "window": 1024,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 14.292509810477815,
+    "mean_nll": 2.6597356105631573,
+    "tokens": 400000,
+    "seconds": 75.42393952794373
+  },
+  {
+    "model": "MPT-7B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 1,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 15.041606865756622,
+    "mean_nll": 2.710820152293262,
+    "tokens": 400000,
+    "seconds": 104.09929448738694
+  },
+  {
+    "model": "MPT-7B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 2,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 15.047085514996471,
+    "mean_nll": 2.7111843189530203,
+    "tokens": 400000,
+    "seconds": 104.26974791102111
+  },
+  {
+    "model": "MPT-7B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2",
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 15.037489972324526,
+    "mean_nll": 2.710546414455988,
+    "tokens": 400000,
+    "seconds": 103.55667641945183
+  },
+  {
+    "model": "MPT-7B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 8,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 15.031524032297215,
+    "mean_nll": 2.710149597978755,
+    "tokens": 400000,
+    "seconds": 103.44449756480753
+  },
+  {
+    "model": "MPT-7B",
+    "method": "streaming",
+    "window": 256,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 14.359993544631303,
+    "mean_nll": 2.664446114081767,
+    "tokens": 400000,
+    "seconds": 56.615594912320375
+  },
+  {
+    "model": "MPT-7B",
+    "method": "streaming",
+    "window": 512,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 14.161299631572144,
+    "mean_nll": 2.650512865944562,
+    "tokens": 400000,
+    "seconds": 62.17870192416012
+  },
+  {
+    "model": "MPT-7B",
+    "method": "window",
+    "window": 1024,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 781.2101191693073,
+    "mean_nll": 6.660844152284358,
+    "tokens": 20000,
+    "seconds": 3.7638765536248684
+  },
+  {
+    "model": "MPT-7B",
+    "method": "window",
+    "window": 2048,
+    "sinks": 0,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 444.6787936357841,
+    "mean_nll": 6.097352209480076,
+    "tokens": 400000,
+    "seconds": 96.3119706120342
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "dense",
+    "window": 0,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 463.719095972489,
+    "mean_nll": 6.139278972288718,
+    "tokens": 20000,
+    "seconds": 30.93870274350047
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "recompute",
+    "window": 1024,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 8.086680656797641,
+    "mean_nll": 2.0902183448707383,
+    "tokens": 20000,
+    "seconds_this_attempt": 1984.6173493023962
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "streaming",
+    "window": 1024,
+    "sinks": 4,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 8.789411666736349,
+    "mean_nll": 2.173547777345126,
+    "tokens": 20000,
+    "seconds": 7.946573708206415
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "streaming",
+    "window": 1024,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 13.58979023723818,
+    "mean_nll": 2.6093187929621187,
+    "tokens": 400000,
+    "seconds": 156.03807386383414
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 1,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 13.802535499043607,
+    "mean_nll": 2.6248523071012904,
+    "tokens": 400000,
+    "seconds": 208.92635978013277
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 2,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 14.106275650302882,
+    "mean_nll": 2.64661977994646,
+    "tokens": 400000,
+    "seconds": 203.44851334020495
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2",
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 14.107250569762845,
+    "mean_nll": 2.6466888900217302,
+    "tokens": 400000,
+    "seconds": 203.42750558257103
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "streaming",
+    "window": 2048,
+    "sinks": 8,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 13.950940810997167,
+    "mean_nll": 2.6355469476418314,
+    "tokens": 400000,
+    "seconds": 204.17392760701478
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "streaming",
+    "window": 256,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 14.545087372254384,
+    "mean_nll": 2.6772532989593314,
+    "tokens": 400000,
+    "seconds": 149.8985178284347
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "streaming",
+    "window": 512,
+    "sinks": 4,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_6"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 13.963618360252898,
+    "mean_nll": 2.6364552586095646,
+    "tokens": 400000,
+    "seconds": 154.8001115527004
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "window",
+    "window": 1024,
+    "sinks": 0,
+    "limit": 20000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "figure_3"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 16.166481516558246,
+    "mean_nll": 2.7829400566257205,
+    "tokens": 20000,
+    "seconds": 5.928144980221987
+  },
+  {
+    "model": "Pythia-12B",
+    "method": "window",
+    "window": 2048,
+    "sinks": 0,
+    "limit": 400000,
+    "first_book": false,
+    "newline": false,
+    "references": [
+      "table_2"
+    ],
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "bfloat16",
+    "status": "ok",
+    "ppl": 22.578475723925088,
+    "mean_nll": 3.1169970508594345,
+    "tokens": 400000,
+    "seconds": 144.52016882784665
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-13b-hf",
+    "window": 1024,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 180.29268353711814,
+      "peak_allocated_gb": 26.783752192,
+      "peak_reserved_gb": 26.83305984
+    },
+    "streaming": {
+      "latency_ms": 39.85964972525835,
+      "peak_allocated_gb": 28.901633536,
+      "peak_reserved_gb": 29.074915328
+    },
+    "speedup": 4.5231878548814715,
+    "status": "ok"
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-13b-hf",
+    "window": 2048,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 432.55633345688693,
+      "peak_allocated_gb": 27.85959936,
+      "peak_reserved_gb": 27.96552192
+    },
+    "streaming": {
+      "latency_ms": 47.175790183246136,
+      "peak_allocated_gb": 31.417171968,
+      "peak_reserved_gb": 31.599886336
+    },
+    "speedup": 9.169032077188263,
+    "status": "ok"
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-13b-hf",
+    "window": 256,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 44.63362952810712,
+      "peak_allocated_gb": 26.434961408,
+      "peak_reserved_gb": 26.489126912
+    },
+    "streaming": {
+      "latency_ms": 39.06415979145095,
+      "peak_allocated_gb": 27.017122816,
+      "peak_reserved_gb": 27.055357952
+    },
+    "speedup": 1.142572367264252,
+    "status": "ok"
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-13b-hf",
+    "window": 4096,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 1108.7539606087375,
+      "peak_allocated_gb": 32.037142528,
+      "peak_reserved_gb": 32.312918016
+    },
+    "streaming": {
+      "latency_ms": 69.26394460606389,
+      "peak_allocated_gb": 36.456485888,
+      "peak_reserved_gb": 37.639684096
+    },
+    "speedup": 16.007664116081383,
+    "status": "ok"
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-13b-hf",
+    "window": 512,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 91.82672775932588,
+      "peak_allocated_gb": 26.501025792,
+      "peak_reserved_gb": 26.629636096
+    },
+    "streaming": {
+      "latency_ms": 39.00959639577195,
+      "peak_allocated_gb": 27.645277696,
+      "peak_reserved_gb": 27.804041216
+    },
+    "speedup": 2.35395226414797,
+    "status": "ok"
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-7b-hf",
+    "window": 1024,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 102.5561788410414,
+      "peak_allocated_gb": 13.873381888,
+      "peak_reserved_gb": 13.931380736
+    },
+    "streaming": {
+      "latency_ms": 30.99619733984582,
+      "peak_allocated_gb": 15.16367104,
+      "peak_reserved_gb": 15.453913088
+    },
+    "speedup": 3.308669696369649,
+    "status": "ok"
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-7b-hf",
+    "window": 2048,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 262.6196522905957,
+      "peak_allocated_gb": 14.735319552,
+      "peak_reserved_gb": 14.812184576
+    },
+    "streaming": {
+      "latency_ms": 30.682818469358608,
+      "peak_allocated_gb": 16.7742592,
+      "peak_reserved_gb": 16.915628032
+    },
+    "speedup": 8.5591762879561,
+    "status": "ok"
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-7b-hf",
+    "window": 256,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 28.632762376219034,
+      "peak_allocated_gb": 13.604545024,
+      "peak_reserved_gb": 13.64197376
+    },
+    "streaming": {
+      "latency_ms": 30.628906446509063,
+      "peak_allocated_gb": 13.955686912,
+      "peak_reserved_gb": 13.9984896
+    },
+    "speedup": 0.9348280986206238,
+    "status": "ok"
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-7b-hf",
+    "window": 4096,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 678.1728647183627,
+      "peak_allocated_gb": 18.082390528,
+      "peak_reserved_gb": 18.215862272
+    },
+    "streaming": {
+      "latency_ms": 43.876331619685516,
+      "peak_allocated_gb": 19.998612992,
+      "peak_reserved_gb": 20.329791488
+    },
+    "speedup": 15.456462281228958,
+    "status": "ok"
+  },
+  {
+    "references": [
+      "figure_10"
+    ],
+    "model": "Llama-2-7b-hf",
+    "window": 512,
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "precision": "fp16",
+    "warmup": 5,
+    "steps": 32,
+    "recompute": {
+      "latency_ms": 50.20654114196077,
+      "peak_allocated_gb": 13.655794176,
+      "peak_reserved_gb": 13.761511424
+    },
+    "streaming": {
+      "latency_ms": 30.95237087109126,
+      "peak_allocated_gb": 14.358340096,
+      "peak_reserved_gb": 14.436794368
+    },
+    "speedup": 1.622058011357457,
+    "status": "ok"
+  }
+]

@@ -1,0 +1,6 @@
+models
+outputs
+logs
+fetch_tar
+*.pyc
+__pycache__

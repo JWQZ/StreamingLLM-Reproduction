@@ -1,0 +1,23 @@
+{
+  "references": [
+    "figure_10"
+  ],
+  "model": "Llama-2-13b-hf",
+  "window": 1024,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "precision": "fp16",
+  "warmup": 5,
+  "steps": 32,
+  "recompute": {
+    "latency_ms": 180.29268353711814,
+    "peak_allocated_gb": 26.783752192,
+    "peak_reserved_gb": 26.83305984
+  },
+  "streaming": {
+    "latency_ms": 39.85964972525835,
+    "peak_allocated_gb": 28.901633536,
+    "peak_reserved_gb": 29.074915328
+  },
+  "speedup": 4.5231878548814715,
+  "status": "ok"
+}

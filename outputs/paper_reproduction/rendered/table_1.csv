@@ -1,0 +1,4 @@
+model,method,window,sinks,newline,tokens,status,ppl,paper_ppl,delta_ppl
+Llama-2-13b-hf,window,1024,0,False,65133,ok,5466.605152191962,5158.07,308.53515219196197
+Llama-2-13b-hf,streaming,1024,4,False,65133,ok,5.4027652673865925,5.4,0.0027652673865921074
+Llama-2-13b-hf,streaming,1024,4,True,65133,ok,5.504116070400594,5.6,-0.09588392959940606

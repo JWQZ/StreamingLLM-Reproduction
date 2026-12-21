@@ -1,0 +1,563 @@
+Worker psxjn35xrw45n801-worker-0
+2.4.1+cu121 4.33.0
+NVIDIA A100-SXM4-80GB
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Stage: smoke / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.46s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  4.96s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.34s/it]
+Smoke test Llama-2-7b-hf: {'dense': 10.032532629591083, 'streaming': 11.280892944967668, 'recompute': 10.699790457272853}
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/MPT-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location=map_location)
+Loading checkpoint shards:  50%|█████     | 1/2 [00:28<00:28, 28.38s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 16.61s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 18.38s/it]
+Smoke test MPT-7B: {'dense': 5.226236747008361, 'streaming': 5.927640988604846, 'recompute': 6.275515938599345}
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Falcon-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:24<00:24, 24.65s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:35<00:00, 16.39s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:35<00:00, 17.63s/it]
+Smoke test Falcon-7B: {'dense': 8.769322025156736, 'streaming': 9.173047090892988, 'recompute': 10.049165687361562}
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Pythia-12B
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:07<00:14,  7.50s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:15<00:07,  7.93s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:18<00:00,  5.76s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:18<00:00,  6.30s/it]
+Smoke test Pythia-12B: {'dense': 5.787486665553648, 'streaming': 6.364321012881971, 'recompute': 6.359152630464906}
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-13b-hf
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:29<00:58, 29.25s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:57<00:28, 28.46s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:14<00:00, 23.18s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:14<00:00, 24.69s/it]
+Smoke test Llama-2-13b-hf: {'dense': 7.62191107742616, 'streaming': 8.434382387875559, 'recompute': 8.575634668085637}
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Stage: efficiency / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Stage: figures / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:09<00:09,  9.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  5.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.11s/it]
+Evaluating Llama-2-7b-hf-dense-0-0-20000
+Evaluating Llama-2-7b-hf-window-2048-0-20000
+Evaluating Llama-2-7b-hf-streaming-2048-4-20000
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/MPT-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location=map_location)
+Loading checkpoint shards:  50%|█████     | 1/2 [00:27<00:27, 27.86s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 16.41s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 18.13s/it]
+Evaluating MPT-7B-dense-0-0-20000
+Evaluating MPT-7B-window-1024-0-20000
+Evaluating MPT-7B-streaming-1024-4-20000
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Falcon-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:25<00:25, 25.27s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 16.94s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 18.19s/it]
+Evaluating Falcon-7B-dense-0-0-20000
+Evaluating Falcon-7B-window-1024-0-20000
+Evaluating Falcon-7B-streaming-1024-4-20000
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Pythia-12B
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:06<00:12,  6.10s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:14<00:07,  7.44s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:17<00:00,  5.34s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:17<00:00,  5.77s/it]
+Evaluating Pythia-12B-dense-0-0-20000
+  19712 / 20000 tokens
+Evaluating Pythia-12B-window-1024-0-20000
+Evaluating Pythia-12B-streaming-1024-4-20000
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-13b-hf
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:26<00:53, 26.98s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:54<00:27, 27.15s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:10<00:00, 22.14s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:10<00:00, 23.47s/it]
+Evaluating Llama-2-13b-hf-dense-0-0-first-book
+  17792 / 65133 tokens
+  25472 / 65133 tokens
+  31360 / 65133 tokens
+  36352 / 65133 tokens
+  40704 / 65133 tokens
+  44544 / 65133 tokens
+  48000 / 65133 tokens
+  51200 / 65133 tokens
+  54144 / 65133 tokens
+  56960 / 65133 tokens
+  59392 / 65133 tokens
+  61696 / 65133 tokens
+  64000 / 65133 tokens
+Evaluating Llama-2-13b-hf-window-1024-0-first-book
+Evaluating Llama-2-13b-hf-streaming-1024-4-first-book
+  60544 / 65133 tokens
+Evaluating Llama-2-13b-hf-streaming-1024-4-first-book-newline
+  61056 / 65133 tokens
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Stage: ablations / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.50s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  4.99s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:10<00:00,  5.36s/it]
+Evaluating Llama-2-7b-hf-window-4096-0-400000
+  69120 / 400000 tokens
+  138880 / 400000 tokens
+  208640 / 400000 tokens
+  278400 / 400000 tokens
+  348032 / 400000 tokens
+Evaluating Llama-2-7b-hf-streaming-4096-1-400000
+  50048 / 400000 tokens
+  99200 / 400000 tokens
+  148352 / 400000 tokens
+  197504 / 400000 tokens
+  246656 / 400000 tokens
+  295808 / 400000 tokens
+  344960 / 400000 tokens
+  394112 / 400000 tokens
+Evaluating Llama-2-7b-hf-streaming-4096-2-400000
+  50688 / 400000 tokens
+  101632 / 400000 tokens
+  152576 / 400000 tokens
+  203520 / 400000 tokens
+  254464 / 400000 tokens
+  305408 / 400000 tokens
+  356352 / 400000 tokens
+Evaluating Llama-2-7b-hf-streaming-4096-4-400000
+  50816 / 400000 tokens
+  101760 / 400000 tokens
+  152704 / 400000 tokens
+  203648 / 400000 tokens
+  254592 / 400000 tokens
+  305536 / 400000 tokens
+  356480 / 400000 tokens
+Evaluating Llama-2-7b-hf-streaming-4096-8-400000
+  50304 / 400000 tokens
+  100864 / 400000 tokens
+  151424 / 400000 tokens
+  201984 / 400000 tokens
+  252544 / 400000 tokens
+  303104 / 400000 tokens
+  353664 / 400000 tokens
+Evaluating Llama-2-7b-hf-streaming-512-4-400000
+  78976 / 400000 tokens
+  158592 / 400000 tokens
+  238080 / 400000 tokens
+  317568 / 400000 tokens
+  395264 / 400000 tokens
+Evaluating Llama-2-7b-hf-streaming-1024-4-400000
+  78592 / 400000 tokens
+  155520 / 400000 tokens
+  232576 / 400000 tokens
+  309888 / 400000 tokens
+  387328 / 400000 tokens
+Evaluating Llama-2-7b-hf-streaming-2048-4-400000
+  73088 / 400000 tokens
+  146560 / 400000 tokens
+  220288 / 400000 tokens
+  294144 / 400000 tokens
+  368384 / 400000 tokens
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/MPT-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location=map_location)
+Loading checkpoint shards:  50%|█████     | 1/2 [00:28<00:28, 28.32s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 16.54s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:36<00:00, 18.31s/it]
+Evaluating MPT-7B-window-2048-0-400000
+  124800 / 400000 tokens
+  249344 / 400000 tokens
+  373888 / 400000 tokens
+Evaluating MPT-7B-streaming-2048-1-400000
+  113920 / 400000 tokens
+  229888 / 400000 tokens
+  345728 / 400000 tokens
+Evaluating MPT-7B-streaming-2048-2-400000
+  113280 / 400000 tokens
+  229248 / 400000 tokens
+  345216 / 400000 tokens
+Evaluating MPT-7B-streaming-2048-4-400000
+  116352 / 400000 tokens
+  232320 / 400000 tokens
+  348160 / 400000 tokens
+Evaluating MPT-7B-streaming-2048-8-400000
+  116224 / 400000 tokens
+  232320 / 400000 tokens
+  348288 / 400000 tokens
+Evaluating MPT-7B-streaming-256-4-400000
+  211840 / 400000 tokens
+Evaluating MPT-7B-streaming-512-4-400000
+  193024 / 400000 tokens
+  386176 / 400000 tokens
+Evaluating MPT-7B-streaming-1024-4-400000
+  159360 / 400000 tokens
+  318464 / 400000 tokens
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Falcon-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:25<00:25, 25.90s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 17.22s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:37<00:00, 18.52s/it]
+Evaluating Falcon-7B-window-2048-0-400000
+  85632 / 400000 tokens
+  171648 / 400000 tokens
+  257664 / 400000 tokens
+  343680 / 400000 tokens
+Evaluating Falcon-7B-streaming-2048-1-400000
+  57472 / 400000 tokens
+  114688 / 400000 tokens
+  172032 / 400000 tokens
+  229248 / 400000 tokens
+  286464 / 400000 tokens
+  343680 / 400000 tokens
+Evaluating Falcon-7B-streaming-2048-2-400000
+  57216 / 400000 tokens
+  113920 / 400000 tokens
+  170752 / 400000 tokens
+  227456 / 400000 tokens
+  284288 / 400000 tokens
+  340992 / 400000 tokens
+  397696 / 400000 tokens
+Evaluating Falcon-7B-streaming-2048-4-400000
+  57216 / 400000 tokens
+  114176 / 400000 tokens
+  171008 / 400000 tokens
+  227968 / 400000 tokens
+  284800 / 400000 tokens
+  341760 / 400000 tokens
+  398592 / 400000 tokens
+Evaluating Falcon-7B-streaming-2048-8-400000
+  59008 / 400000 tokens
+  117376 / 400000 tokens
+  175744 / 400000 tokens
+  234240 / 400000 tokens
+  292992 / 400000 tokens
+  351616 / 400000 tokens
+Evaluating Falcon-7B-streaming-256-4-400000
+  81792 / 400000 tokens
+  164224 / 400000 tokens
+  246400 / 400000 tokens
+  328960 / 400000 tokens
+Evaluating Falcon-7B-streaming-512-4-400000
+  80000 / 400000 tokens
+  159104 / 400000 tokens
+  238208 / 400000 tokens
+  317184 / 400000 tokens
+  396032 / 400000 tokens
+Evaluating Falcon-7B-streaming-1024-4-400000
+  67456 / 400000 tokens
+  134912 / 400000 tokens
+  201984 / 400000 tokens
+  268928 / 400000 tokens
+  336000 / 400000 tokens
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Pythia-12B
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:09<00:18,  9.30s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:19<00:09,  9.65s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  6.47s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:21<00:00,  7.29s/it]
+Evaluating Pythia-12B-window-2048-0-400000
+  83200 / 400000 tokens
+  166272 / 400000 tokens
+  249344 / 400000 tokens
+  332416 / 400000 tokens
+Evaluating Pythia-12B-streaming-2048-1-400000
+  57728 / 400000 tokens
+  115200 / 400000 tokens
+  172672 / 400000 tokens
+  230144 / 400000 tokens
+  287616 / 400000 tokens
+  345088 / 400000 tokens
+Evaluating Pythia-12B-streaming-2048-2-400000
+  58752 / 400000 tokens
+  117888 / 400000 tokens
+  177024 / 400000 tokens
+  236160 / 400000 tokens
+  295296 / 400000 tokens
+  354432 / 400000 tokens
+Evaluating Pythia-12B-streaming-2048-4-400000
+  58752 / 400000 tokens
+  117888 / 400000 tokens
+  177024 / 400000 tokens
+  236160 / 400000 tokens
+  295296 / 400000 tokens
+  354432 / 400000 tokens
+Evaluating Pythia-12B-streaming-2048-8-400000
+  59136 / 400000 tokens
+  117888 / 400000 tokens
+  176768 / 400000 tokens
+  235520 / 400000 tokens
+  294272 / 400000 tokens
+  353024 / 400000 tokens
+Evaluating Pythia-12B-streaming-256-4-400000
+  78208 / 400000 tokens
+  158976 / 400000 tokens
+  239616 / 400000 tokens
+  320000 / 400000 tokens
+Evaluating Pythia-12B-streaming-512-4-400000
+  77184 / 400000 tokens
+  154496 / 400000 tokens
+  232320 / 400000 tokens
+  310144 / 400000 tokens
+  387968 / 400000 tokens
+Evaluating Pythia-12B-streaming-1024-4-400000
+  76800 / 400000 tokens
+  153856 / 400000 tokens
+  230784 / 400000 tokens
+  307840 / 400000 tokens
+  384768 / 400000 tokens
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/utils/generic.py:311: FutureWarning: `torch.utils._pytree._register_pytree_node` is deprecated. Please use `torch.utils._pytree.register_pytree_node` instead.
+  torch.utils._pytree._register_pytree_node(
+Stage: oracle / torch 2.4.1+cu121 / GPU NVIDIA A100-SXM4-80GB
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-7b-hf
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:07<00:07,  7.92s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.57s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:13<00:00,  6.77s/it]
+Evaluating Llama-2-7b-hf-recompute-2048-0-20000
+  2472 / 20000 recomputed predictions
+  2896 / 20000 recomputed predictions
+  3320 / 20000 recomputed predictions
+  3744 / 20000 recomputed predictions
+  4168 / 20000 recomputed predictions
+  4592 / 20000 recomputed predictions
+  5016 / 20000 recomputed predictions
+  5440 / 20000 recomputed predictions
+  5864 / 20000 recomputed predictions
+  6288 / 20000 recomputed predictions
+  6712 / 20000 recomputed predictions
+  7136 / 20000 recomputed predictions
+  7560 / 20000 recomputed predictions
+  7984 / 20000 recomputed predictions
+  8408 / 20000 recomputed predictions
+  8832 / 20000 recomputed predictions
+  9256 / 20000 recomputed predictions
+  9680 / 20000 recomputed predictions
+  10104 / 20000 recomputed predictions
+  10528 / 20000 recomputed predictions
+  10952 / 20000 recomputed predictions
+  11376 / 20000 recomputed predictions
+  11800 / 20000 recomputed predictions
+  12224 / 20000 recomputed predictions
+  12648 / 20000 recomputed predictions
+  13072 / 20000 recomputed predictions
+  13496 / 20000 recomputed predictions
+  13920 / 20000 recomputed predictions
+  14344 / 20000 recomputed predictions
+  14768 / 20000 recomputed predictions
+  15192 / 20000 recomputed predictions
+  15616 / 20000 recomputed predictions
+  16040 / 20000 recomputed predictions
+  16464 / 20000 recomputed predictions
+  16888 / 20000 recomputed predictions
+  17312 / 20000 recomputed predictions
+  17736 / 20000 recomputed predictions
+  18160 / 20000 recomputed predictions
+  18584 / 20000 recomputed predictions
+  19008 / 20000 recomputed predictions
+  19432 / 20000 recomputed predictions
+  19856 / 20000 recomputed predictions
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/MPT-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]/mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/envs/streaming/lib/python3.8/site-packages/transformers/modeling_utils.py:488: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location=map_location)
+Loading checkpoint shards:  50%|█████     | 1/2 [00:31<00:31, 31.10s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:44<00:00, 20.45s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:44<00:00, 22.04s/it]
+Evaluating MPT-7B-recompute-1024-0-20000
+  1952 / 20000 recomputed predictions
+  2880 / 20000 recomputed predictions
+  3808 / 20000 recomputed predictions
+  4736 / 20000 recomputed predictions
+  5664 / 20000 recomputed predictions
+  6592 / 20000 recomputed predictions
+  7520 / 20000 recomputed predictions
+  8448 / 20000 recomputed predictions
+  9376 / 20000 recomputed predictions
+  10304 / 20000 recomputed predictions
+  11232 / 20000 recomputed predictions
+  12160 / 20000 recomputed predictions
+  13088 / 20000 recomputed predictions
+  14016 / 20000 recomputed predictions
+  14944 / 20000 recomputed predictions
+  15872 / 20000 recomputed predictions
+  16800 / 20000 recomputed predictions
+  17728 / 20000 recomputed predictions
+  18656 / 20000 recomputed predictions
+  19584 / 20000 recomputed predictions
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Falcon-7B
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:27<00:27, 27.90s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 18.92s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:40<00:00, 20.27s/it]
+Evaluating Falcon-7B-recompute-1024-0-20000
+  1680 / 20000 recomputed predictions
+  2336 / 20000 recomputed predictions
+  2992 / 20000 recomputed predictions
+  3648 / 20000 recomputed predictions
+  4304 / 20000 recomputed predictions
+  4960 / 20000 recomputed predictions
+  5616 / 20000 recomputed predictions
+  6272 / 20000 recomputed predictions
+  6928 / 20000 recomputed predictions
+  7584 / 20000 recomputed predictions
+  8240 / 20000 recomputed predictions
+  8896 / 20000 recomputed predictions
+  9552 / 20000 recomputed predictions
+  10208 / 20000 recomputed predictions
+  10864 / 20000 recomputed predictions
+  11520 / 20000 recomputed predictions
+  12176 / 20000 recomputed predictions
+  12832 / 20000 recomputed predictions
+  13488 / 20000 recomputed predictions
+  14144 / 20000 recomputed predictions
+  14800 / 20000 recomputed predictions
+  15456 / 20000 recomputed predictions
+  16112 / 20000 recomputed predictions
+  16768 / 20000 recomputed predictions
+  17424 / 20000 recomputed predictions
+  18080 / 20000 recomputed predictions
+  18736 / 20000 recomputed predictions
+  19392 / 20000 recomputed predictions
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Pythia-12B
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:14<00:29, 14.99s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:27<00:13, 13.50s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:31<00:00,  9.20s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:31<00:00, 10.51s/it]
+Evaluating Pythia-12B-recompute-1024-0-20000
+  1600 / 20000 recomputed predictions
+  2176 / 20000 recomputed predictions
+  2752 / 20000 recomputed predictions
+  3328 / 20000 recomputed predictions
+  3904 / 20000 recomputed predictions
+  4480 / 20000 recomputed predictions
+  5056 / 20000 recomputed predictions
+  5632 / 20000 recomputed predictions
+  6208 / 20000 recomputed predictions
+  6784 / 20000 recomputed predictions
+  7360 / 20000 recomputed predictions
+  7936 / 20000 recomputed predictions
+  8512 / 20000 recomputed predictions
+  9088 / 20000 recomputed predictions
+  9664 / 20000 recomputed predictions
+  10240 / 20000 recomputed predictions
+  10816 / 20000 recomputed predictions
+  11392 / 20000 recomputed predictions
+  11968 / 20000 recomputed predictions
+  12544 / 20000 recomputed predictions
+  13120 / 20000 recomputed predictions
+  13696 / 20000 recomputed predictions
+  14272 / 20000 recomputed predictions
+  14848 / 20000 recomputed predictions
+  15424 / 20000 recomputed predictions
+  16000 / 20000 recomputed predictions
+  16576 / 20000 recomputed predictions
+  17152 / 20000 recomputed predictions
+  17728 / 20000 recomputed predictions
+  18304 / 20000 recomputed predictions
+  18880 / 20000 recomputed predictions
+  19456 / 20000 recomputed predictions
+Loading /mnt/dolphinfs/hdd_pool/docker/user/hadoop-search/chenjinwen04/model_zoo/streaming-llm-main/Llama-2-13b-hf
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:32<01:04, 32.37s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [01:05<00:33, 33.07s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:24<00:00, 26.57s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:24<00:00, 28.26s/it]
+Evaluating Llama-2-13b-hf-recompute-1024-0-first-book
+  1496 / 65133 recomputed predictions
+  1960 / 65133 recomputed predictions
+  2424 / 65133 recomputed predictions
+  2888 / 65133 recomputed predictions
+  3352 / 65133 recomputed predictions
+  3816 / 65133 recomputed predictions
+  4280 / 65133 recomputed predictions
+  4744 / 65133 recomputed predictions
+  5208 / 65133 recomputed predictions
+  5672 / 65133 recomputed predictions
+  6136 / 65133 recomputed predictions
+  6600 / 65133 recomputed predictions
+  7064 / 65133 recomputed predictions
+  7528 / 65133 recomputed predictions
+  7992 / 65133 recomputed predictions
+  8456 / 65133 recomputed predictions
+  8920 / 65133 recomputed predictions
+  9384 / 65133 recomputed predictions
+  9848 / 65133 recomputed predictions
+  10312 / 65133 recomputed predictions
+  10776 / 65133 recomputed predictions
+  11240 / 65133 recomputed predictions
+  11704 / 65133 recomputed predictions
+  12168 / 65133 recomputed predictions
+  12632 / 65133 recomputed predictions
+  13096 / 65133 recomputed predictions
+  13560 / 65133 recomputed predictions
+  14024 / 65133 recomputed predictions
+  14488 / 65133 recomputed predictions
+  14952 / 65133 recomputed predictions
+  15416 / 65133 recomputed predictions
+  15880 / 65133 recomputed predictions
+  16344 / 65133 recomputed predictions
+  16808 / 65133 recomputed predictions
+  17272 / 65133 recomputed predictions
+  17736 / 65133 recomputed predictions
+  18200 / 65133 recomputed predictions
+  18664 / 65133 recomputed predictions
+  19128 / 65133 recomputed predictions
+  19592 / 65133 recomputed predictions
+  20056 / 65133 recomputed predictions
+  20520 / 65133 recomputed predictions
+  20984 / 65133 recomputed predictions
+  21448 / 65133 recomputed predictions
+  21912 / 65133 recomputed predictions
+  22376 / 65133 recomputed predictions
+  22840 / 65133 recomputed predictions
+  23304 / 65133 recomputed predictions
+  23768 / 65133 recomputed predictions
+  24232 / 65133 recomputed predictions
+  24696 / 65133 recomputed predictions
+  25160 / 65133 recomputed predictions
+  25624 / 65133 recomputed predictions
+  26088 / 65133 recomputed predictions
+  26552 / 65133 recomputed predictions
+  27016 / 65133 recomputed predictions
+  27480 / 65133 recomputed predictions
+  27944 / 65133 recomputed predictions
+  28408 / 65133 recomputed predictions
+  28872 / 65133 recomputed predictions
+  29336 / 65133 recomputed predictions
+  29800 / 65133 recomputed predictions
+  30264 / 65133 recomputed predictions
+  30728 / 65133 recomputed predictions
+  31192 / 65133 recomputed predictions
+  31656 / 65133 recomputed predictions
+  32120 / 65133 recomputed predictions
+  32584 / 65133 recomputed predictions
+  33048 / 65133 recomputed predictions
+  33512 / 65133 recomputed predictions
+  33976 / 65133 recomputed predictions
+  34440 / 65133 recomputed predictions
+  34904 / 65133 recomputed predictions
+  35368 / 65133 recomputed predictions
+  35832 / 65133 recomputed predictions
+  36296 / 65133 recomputed predictions
+  36760 / 65133 recomputed predictions
+  37224 / 65133 recomputed predictions
+  37688 / 65133 recomputed predictions
+  38152 / 65133 recomputed predictions
+  38616 / 65133 recomputed predictions
+  39080 / 65133 recomputed predictions
+  39544 / 65133 recomputed predictions
+  40008 / 65133 recomputed predictions
+  40472 / 65133 recomputed predictions
+  40936 / 65133 recomputed predictions
+  41400 / 65133 recomputed predictions
+  41864 / 65133 recomputed predictions
+  42328 / 65133 recomputed predictions
+  42792 / 65133 recomputed predictions
+  43256 / 65133 recomputed predictions
+  43720 / 65133 recomputed predictions
+  44184 / 65133 recomputed predictions
+  44648 / 65133 recomputed predictions
+  45112 / 65133 recomputed predictions
+  45576 / 65133 recomputed predictions
+  46040 / 65133 recomputed predictions
+  46504 / 65133 recomputed predictions
+  46968 / 65133 recomputed predictions
+  47432 / 65133 recomputed predictions
+  47896 / 65133 recomputed predictions
+  48360 / 65133 recomputed predictions
+  48824 / 65133 recomputed predictions
+  49288 / 65133 recomputed predictions
+  49752 / 65133 recomputed predictions
+  50216 / 65133 recomputed predictions
+  50680 / 65133 recomputed predictions
+  51144 / 65133 recomputed predictions
+  51608 / 65133 recomputed predictions
+  52072 / 65133 recomputed predictions
+  52536 / 65133 recomputed predictions
+  53000 / 65133 recomputed predictions
+  53464 / 65133 recomputed predictions
+  53928 / 65133 recomputed predictions
+  54392 / 65133 recomputed predictions
+  54856 / 65133 recomputed predictions
+  55320 / 65133 recomputed predictions
+  55784 / 65133 recomputed predictions
+  56248 / 65133 recomputed predictions
+  56712 / 65133 recomputed predictions
+  57176 / 65133 recomputed predictions
+  57640 / 65133 recomputed predictions
+  58104 / 65133 recomputed predictions
+  58568 / 65133 recomputed predictions
+  59032 / 65133 recomputed predictions
+  59496 / 65133 recomputed predictions
+  59960 / 65133 recomputed predictions
+  60424 / 65133 recomputed predictions
+  60888 / 65133 recomputed predictions
+  61352 / 65133 recomputed predictions
+  61816 / 65133 recomputed predictions
+  62280 / 65133 recomputed predictions
+  62744 / 65133 recomputed predictions
+  63208 / 65133 recomputed predictions
+  63672 / 65133 recomputed predictions
+  64136 / 65133 recomputed predictions
+  64600 / 65133 recomputed predictions
+  65064 / 65133 recomputed predictions

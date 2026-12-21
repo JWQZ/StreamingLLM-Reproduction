@@ -1,0 +1,9 @@
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+data/pg19_test.jsonl
+.cache/
+__pycache__/
+*.pyc
